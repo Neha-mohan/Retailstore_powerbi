@@ -87,6 +87,4 @@ An interactive Power BI report built on a retail sales dataset of about 5,000 or
 2. Open it in Power BI Desktop (free from Microsoft).
 3. Use the slicers on the Overview and Time series Analysis pages to explore the data.
 
-## Author
-**Neha Mohan K**
-[LinkedIn](https://linkedin.com/in/neha-mohan-k) | nehavishakam2005@gmail.com
+
